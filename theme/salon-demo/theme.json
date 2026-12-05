@@ -68,9 +68,6 @@
 				"typography": { "fontWeight": "600" },
 				"spacing": { "padding": { "top": "0.85em", "bottom": "0.85em", "left": "2em", "right": "2em" } }
 			}
-		},
-		"blocks": {
-			"core/post-title": { "typography": { "fontSize": "var(--wp--preset--font-size--x-large)" } }
 		}
 	},
 	"templateParts": [
