@@ -21,7 +21,7 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">※デモサイトのため、このボタンは実際の予約には接続されていません。</p>
+<!-- wp:paragraph {"align":"center","fontSize":"text-sm"} -->
+<p class="has-text-align-center has-text-sm-font-size">※デモサイトのため、このボタンは実際の予約には接続されていません。</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

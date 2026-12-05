@@ -17,6 +17,7 @@
 		},
 		"typography": {
 			"fluid": true,
+			"defaultFontSizes": false,
 			"fontFamilies": [
 				{
 					"slug": "sans",
@@ -30,11 +31,11 @@
 				}
 			],
 			"fontSizes": [
-				{ "slug": "small", "name": "小", "size": "0.875rem" },
-				{ "slug": "medium", "name": "標準", "size": "1rem" },
-				{ "slug": "large", "name": "大", "size": "1.375rem", "fluid": { "min": "1.2rem", "max": "1.5rem" } },
-				{ "slug": "x-large", "name": "特大", "size": "2rem", "fluid": { "min": "1.6rem", "max": "2.2rem" } },
-				{ "slug": "xx-large", "name": "超特大", "size": "3rem", "fluid": { "min": "2rem", "max": "3.4rem" } }
+				{ "slug": "text-sm", "name": "小", "size": "0.875rem" },
+				{ "slug": "text-md", "name": "標準", "size": "1rem" },
+				{ "slug": "text-lg", "name": "大", "size": "1.375rem", "fluid": { "min": "1.2rem", "max": "1.5rem" } },
+				{ "slug": "text-xl", "name": "特大", "size": "2rem", "fluid": { "min": "1.6rem", "max": "2.2rem" } },
+				{ "slug": "text-xxl", "name": "超特大", "size": "3rem", "fluid": { "min": "2rem", "max": "3.4rem" } }
 			]
 		},
 		"spacing": {
@@ -51,7 +52,7 @@
 		"color": { "background": "var(--wp--preset--color--base)", "text": "var(--wp--preset--color--contrast)" },
 		"typography": {
 			"fontFamily": "var(--wp--preset--font-family--sans)",
-			"fontSize": "var(--wp--preset--font-size--medium)",
+			"fontSize": "var(--wp--preset--font-size--text-md)",
 			"lineHeight": "1.85"
 		},
 		"spacing": { "blockGap": "1.5rem", "padding": { "left": "1.25rem", "right": "1.25rem" } },

@@ -14,9 +14,9 @@
 <!-- wp:query {"queryId":1,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
 <div class="wp-block-query"><!-- wp:post-template -->
 <!-- wp:group {"className":"news-item","layout":{"type":"constrained"}} -->
-<div class="wp-block-group news-item"><!-- wp:post-date {"format":"Y年n月j日","fontSize":"small"} /-->
+<div class="wp-block-group news-item"><!-- wp:post-date {"format":"Y年n月j日","fontSize":"text-sm"} /-->
 
-<!-- wp:post-title {"isLink":true,"fontSize":"large"} /--></div>
+<!-- wp:post-title {"isLink":true,"fontSize":"text-lg"} /--></div>
 <!-- /wp:group -->
 <!-- /wp:post-template --></div>
 <!-- /wp:query -->

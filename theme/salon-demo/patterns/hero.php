@@ -9,12 +9,12 @@
 <!-- wp:group {"align":"full","className":"salon-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained","contentSize":"1080px"}} -->
 <div class="wp-block-group alignfull salon-hero" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"58%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:58%"><!-- wp:paragraph {"textColor":"primary","fontSize":"small"} -->
-<p class="has-primary-color has-text-color has-small-font-size">HAIR &amp; BEAUTY SALON（架空）</p>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:58%"><!-- wp:paragraph {"textColor":"primary","fontSize":"text-sm"} -->
+<p class="has-primary-color has-text-color has-text-sm-font-size">HAIR &amp; BEAUTY SALON（架空）</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":1,"fontSize":"xx-large"} -->
-<h1 class="wp-block-heading has-xx-large-font-size">いつもの毎日を、<br>すこし心地よく。</h1>
+<!-- wp:heading {"level":1,"fontSize":"text-xxl"} -->
+<h1 class="wp-block-heading has-text-xxl-font-size">いつもの毎日を、<br>すこし心地よく。</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
