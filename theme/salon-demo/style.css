@@ -55,7 +55,7 @@ body { padding-bottom: 36px; }
 }
 .wp-block-table thead { border: 0; }
 .wp-block-table thead th { background: var(--wp--preset--color--base-2); border-bottom: 2px solid var(--wp--preset--color--primary); }
-.wp-block-table td:last-child.price, .price-table td:last-child { text-align: right; white-space: nowrap; }
+.price-table th:last-child, .price-table td:last-child { text-align: right; white-space: nowrap; }
 .wp-block-table.is-style-stripes tbody tr:nth-child(odd) { background: transparent; }
 .wp-block-table.is-style-stripes { border: 0; }
 
