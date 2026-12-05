@@ -1,0 +1,74 @@
+/*
+Theme Name: Salon Demo
+Theme URI: https://github.com/hiroponian-coder/wp-salon-demo
+Author: ミハトWEB制作
+Description: 架空の美容サロン「Salon RURI」のデモ用ブロックテーマ。担当者がブロックエディタだけで更新できることを見せるためのサンプルです。実在の店舗ではありません。
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: salon-demo
+*/
+
+/* 見た目の細かい調整だけここに書く。色・文字・余白は theme.json にある。 */
+
+/* 画面の下に常に出る「デモ」表示。消さないこと（functions.php が出力） */
+.demo-ribbon {
+	position: fixed;
+	left: 0; right: 0; bottom: 0;
+	z-index: 99999;
+	background: #2f2a28;
+	color: #fff;
+	text-align: center;
+	font-size: 14px;
+	padding: 6px 12px;
+	letter-spacing: .05em;
+}
+body { padding-bottom: 36px; }
+
+/* ヘッダー */
+.site-header { border-bottom: 1px solid var(--wp--preset--color--line); }
+.site-header .wp-block-site-title a { text-decoration: none; }
+
+/* ヒーロー（トップ最初の大きな見出し部分） */
+.salon-hero {
+	background-image: linear-gradient(135deg, #f1e1e0 0%, #f6efe7 55%, #dfe8e3 100%);
+}
+
+/* カード */
+.salon-card {
+	background: #fff;
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: 12px;
+	height: 100%;
+}
+
+/* 表（料金・営業時間）を見やすく */
+.wp-block-table table { border-collapse: collapse; width: 100%; }
+.wp-block-table th, .wp-block-table td {
+	border: 0;
+	border-bottom: 1px solid var(--wp--preset--color--line);
+	padding: .7em .8em;
+	text-align: left;
+}
+.wp-block-table thead { border: 0; }
+.wp-block-table thead th { background: var(--wp--preset--color--base-2); border-bottom: 2px solid var(--wp--preset--color--primary); }
+.wp-block-table td:last-child.price, .price-table td:last-child { text-align: right; white-space: nowrap; }
+.wp-block-table.is-style-stripes tbody tr:nth-child(odd) { background: transparent; }
+.wp-block-table.is-style-stripes { border: 0; }
+
+/* お知らせ一覧 */
+.news-item { border-bottom: 1px solid var(--wp--preset--color--line); padding: .9em 0; }
+.news-item .wp-block-post-title a { text-decoration: none; }
+.news-item .wp-block-post-title a:hover { text-decoration: underline; }
+
+/* 地図の代わりの画像 */
+.map-image img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--wp--preset--color--line); }
+
+/* スマホ */
+@media (max-width: 781px) {
+	.salon-hero { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+	.wp-block-table th, .wp-block-table td { padding: .6em .5em; font-size: .95em; }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Salon RURI（架空の美容サロン）デモ",
+    "description": "WordPress ブロックテーマのデモ。架空の店舗です。",
+    "author": "ミハトWEB制作"
+  },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "login": true,
+  "steps": [
+    { "step": "setSiteLanguage", "language": "ja" },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/hiroponian-coder/wp-salon-demo/main/salon-demo.zip"
+      },
+      "options": { "activate": true }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require get_theme_file_path( 'inc/setup.php' );"
+    }
+  ]
+}
